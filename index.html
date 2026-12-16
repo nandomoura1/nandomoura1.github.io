@@ -43,7 +43,7 @@ function show(){
  cap.textContent=it.caption;kind.textContent=it.kind;date.textContent=it.date;dots.textContent=(i+1)+' / '+items.length;
  let el;
  if(!FOTOS&&it.video){el=document.createElement('video');el.src=it.video;el.poster=it.thumb;el.autoplay=true;el.muted=true;el.playsInline=true;
-   el.onended=next;el.onerror=()=>{el.replaceWith(img(it))};dur=25000;}
+   el.onended=next;el.onerror=()=>{el.replaceWith(img(it))};dur=10000;}
  else{el=img(it);dur=5000;}
  el.id='media';stage.appendChild(el);
  start=Date.now();requestAnimationFrame(tick);timer=setTimeout(next,dur);
